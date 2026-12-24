@@ -1,6 +1,6 @@
-# NOVENTA!
+# Noventa Org.
 
-Site oficial da NOVENTA!
+Site oficial da Noventa Org.
 
 **[noventaorg.com](https://noventaorg.com)**
 
